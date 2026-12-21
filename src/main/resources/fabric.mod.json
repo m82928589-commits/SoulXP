@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "soulxp",
+  "version": "${version}",
+  "name": "SoulXP",
+  "description": "Earn 1-5 souls for mob kills and track them with a blue vertical HUD.",
+  "authors": ["SoulXP Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.soulxp.SoulXP"],
+    "client": ["de.soulxp.client.SoulXPClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
